@@ -1,5 +1,9 @@
 # Changelog
 
+### v1.1.0 (2026-12-24)
+
+- Add map_dict type
+
 ### v0.9.0 (2022-02-01)
 
 - Bump requirements to >=1.5

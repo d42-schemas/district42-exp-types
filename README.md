@@ -72,3 +72,15 @@ register_type("unordered", UnorderedSchema)
 
 print(schema.unordered)
 ```
+
+[map_dict](https://github.com/d42-schemas/district42-exp-types/blob/master/district42_exp_types/map_dict/__init__.py)
+
+```python
+from d42 import schema
+from d42.declaration import register_type
+from district42_exp_types.map_dict import MapDictSchema
+
+register_type("map_dict", MapDictSchema)
+
+print(schema.map_dict({schema.str: schema.int}))
+```
